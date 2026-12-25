@@ -1,6 +1,8 @@
 # Mario-GPT
 
-> **Disclaimer:** Not affiliated with Nintendo in any way. No Nintendo ROMs, game code, graphics, or copyrighted assets are included in this repository. See [Legal disclaimer](#legal-disclaimer) below.
+> [!IMPORTANT]
+> **Not affiliated with Nintendo in any way.**
+> This is an independent, non-commercial research and educational demonstration and is not endorsed by, sponsored by, or associated with Nintendo Co., Ltd. or Nintendo of America Inc. No Nintendo ROMs, game code, graphics, audio, or copyrighted assets are included in this repository. Running it requires your own legally obtained copy of *Super Mario Bros.* See [Legal disclaimer](#legal-disclaimer) for full details.
 
 Mario-GPT runs a small language model inside an unmodified 1985 *Super Mario Bros.* NES cartridge, booted from power-on Frame 0 using only controller inputs with no resets and no ROM patches.
 
