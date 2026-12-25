@@ -1,0 +1,25 @@
+{
+  "questions": [
+    {
+      "q": "WHO ARE YOU",
+      "a": "ITS A ME MARIO!"
+    },
+    {
+      "q": "NO STREAM",
+      "a": "ZERO STREAMING!"
+    },
+    {
+      "q": "HOW DO YOU RUN",
+      "a": "ONLY 2KB RAM!"
+    },
+    {
+      "q": "PEACH",
+      "a": "ANOTHER CASTLE!"
+    }
+  ],
+  "boot_bytes": 4416,
+  "boot_strobes": 2208,
+  "total_strobes": 3235,
+  "total_bytes": 6470,
+  "weight_bytes_during_inference": 0
+}

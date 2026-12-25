@@ -1,0 +1,26 @@
+# Do not commit copyrighted ROMs
+roms/*.nes
+roms/*.NES
+*.nes
+*.NES
+
+# Build outputs (assembled 6502 binaries & objects)
+asm/build/
+*.o
+*.lst
+*.map
+
+# Capture & render outputs
+captures/
+*.mkv
+*.mp4
+*.wav
+*.fifo
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
